@@ -1,5 +1,3 @@
-# Programming-Paradigms
-
 # Hospital Intake Assistant
 
 A Java 17 / Swing desktop starter project for hospital front-desk intake. It includes a conversational symptom intake assistant (Groq API optional), three editable form templates, and a locally generated PDF intake report.
